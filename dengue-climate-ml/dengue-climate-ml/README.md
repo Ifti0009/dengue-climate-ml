@@ -48,6 +48,4 @@ The data are **not** included in this repository.
 
 If you use this code, please cite the associated article (details to be added on publication).
 
-## License
 
-<!-- choose one, e.g. MIT -->
